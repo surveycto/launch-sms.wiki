@@ -1,5 +1,4 @@
-# The launch-sms field plug-in
-he **launch-sms** field plug-in can launch the Android SMS application, populating it with a phone number and message captured in the form, ready to be sent by the user.
+The **launch-sms** field plug-in can launch the Android SMS application, populating it with a phone number and message captured in the form, ready to be sent by the user.
 
 ![launch-sms screenshot](https://github.com/surveycto/launch-sms/blob/master/extras/launch-sms.jpg)
 
