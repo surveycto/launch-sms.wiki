@@ -27,9 +27,9 @@ In the above example, the phone number is specified as the value stored in the "
 
 ## Using the field plug-in on a device
 
-For the user of your form, using the launch-sms field plug-in is as simple as filling out a phone number, a message to send, and tapping on the "SEND SMS" button. They will need to 
+For the user of your form, using the **launch-sms** field plug-in is as simple to use as filling out a phone number, a message to send, and tapping on the "SEND SMS" button.
 
-Please note that the plug-in can't tell valid phone numbers apart from non-phone numbers. You will have to design your form to help validate phone numbers. Similarly, limits on the length of SMS messages imposed by cellular providers aren't accounted for. However, the user of your form could return to SurveyCTO Collect, fix any problems with the phone number and tap on "SEND SMS" again.
+**Please note:** the plug-in can't tell valid phone numbers apart from non-phone numbers. You will have to design your form to help validate phone numbers. Similarly, limits on the length of SMS messages imposed by cellular providers aren't accounted for. However, the user of your form could return to SurveyCTO Collect, fix any problems with the phone number and tap on "SEND SMS" again.
 
 ## Example use case
 In addition to the basic sample form you see on GitHub, see [this sample form](https://docs.google.com/spreadsheets/d/1FexYQAJDV5jDiV8jEGtyHuyo6H7JFmPL7N6WmW1Z6MM/edit?usp=sharing) for an example use case. In this sample form, farmers are interviewed, and qualifying farmers will be sent an SMS inviting them to a cooperative meeting. Take a look!
