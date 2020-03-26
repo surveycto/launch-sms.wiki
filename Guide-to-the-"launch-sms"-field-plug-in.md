@@ -8,7 +8,7 @@ Please note that this field plug-in works only on Android.
 
 ## Getting started
 
-First, [download the field plug-in zip file](https://github.com/surveycto/launch-sms/raw/master/launch-sms.fieldplugin.zip) from the GitHub repository. A [sample form](https://github.com/surveycto/launch-sms/blob/master/extras/test-form/Launch%20SMS.xlsx) in Excel format is also available for quick testing.
+First, [download the field plug-in zip file](https://github.com/surveycto/launch-sms/raw/master/launch-sms.fieldplugin.zip) from the GitHub repository. An [example form](https://github.com/surveycto/launch-sms/blob/master/extras/test-form/Launch%20SMS.xlsx) in Excel format is also available for quick testing.
 
 Secondly, you will have to attach the field plug-in zip file to your form, and the name of the plug-in must be specified in a field's _appearance_ parameter, with the prefix "custom-". 
 
