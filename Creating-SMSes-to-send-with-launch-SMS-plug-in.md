@@ -1,4 +1,6 @@
-The **launch-sms** field plug-in can launch the Android SMS application, populating it with a phone number and message captured in the form, ready to be sent by the user. 
+The **launch-sms** field plug-in can launch the Android SMS application, populating it with a phone number and message captured in the form, ready to be sent by the user.
+
+![launch-sms screenshot](https://github.com/surveycto/launch-sms/blob/master/extras/launch-sms.jpg)
 
 This SMS might contain important feedback for the respondent that was captured in the form. For example, the SMS could contain the details of an assessment, an appointment to be kept, or a receipt for a transaction. There are numerous potentially useful applications for generating SMS messages.
 
@@ -10,7 +12,7 @@ First, [download the field plug-in zip file](https://github.com/surveycto/launch
 
 Secondly, you will have to attach the field plug-in zip file to your form, and the name of the plug-in must be specified in a field's _appearance_ parameter, with the prefix "custom-". 
 
-Thirdly, the **launch-sms**field plug-in also requires two parameters to be specified:
+Thirdly, the **launch-sms** field plug-in also requires two parameters to be specified:
 
 1. `number`: The phone number to send the message to. 
 2. `message`: The message to send to the specified number.
