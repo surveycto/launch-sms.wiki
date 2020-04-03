@@ -17,7 +17,7 @@ Thirdly, the **launch-sms** field plug-in also requires two parameters to be spe
 1. `number`: The phone number to send the message to. 
 2. `message`: The message to send to the specified number.
 
-Both of the above parameters can be dynamically populated with values entered into fields in the form design. The [product documentation](https://docs.surveycto.com/02-designing-forms/03-advanced-topics/06.using-field-plug-ins.html) has specific instructions but in the end, your plug-in should be something like the following:
+Both of the above parameters can be dynamically populated with values entered into fields in the form design. The [product documentation](https://docs.surveycto.com/02-designing-forms/03-advanced-topics/06.using-field-plug-ins.html) has specific instructions but in the end, your plug-in should be specified something like the following:
 
 ```
 custom-launch-sms(number=${number},message=${message})
@@ -25,7 +25,7 @@ custom-launch-sms(number=${number},message=${message})
 
 In the above example, the phone number is specified as the value stored in the "number" field in the form design, and the message to be sent is specified as the value stored in the "message" field.
 
-## Using the field plug-in on a device
+## Using the field plug-in on an Android device
 
 For the user of your form, using the **launch-sms** field plug-in is as simple to use as filling out a phone number, a message to send, and tapping on the "SEND SMS" button.
 
@@ -34,5 +34,7 @@ For the user of your form, using the **launch-sms** field plug-in is as simple t
 ## Example use case
 In addition to the basic sample form you see on GitHub, see [this sample form](https://docs.google.com/spreadsheets/d/1FexYQAJDV5jDiV8jEGtyHuyo6H7JFmPL7N6WmW1Z6MM/edit?usp=sharing) for an example use case. In this sample form, farmers are interviewed, and qualifying farmers will be sent an SMS inviting them to a cooperative meeting. Take a look!
 
-## Additional notes
+## Notes for developers
 While the field plug-in itself is useful, the **launch-sms** field plug-in is also an example for developers on how to use [Android intents](https://support.surveycto.com/hc/en-us/articles/360033693033-Using-Android-intents) as part of a field plug-in, to launch and send data to another Android application (this is why **launch-sms** works only on Android). While this was possible before, you can now design intuitive interfaces which help the users of your form understand intuitively what to do.
+
+The [feature-demo-intents field plug-in](https://github.com/surveycto/feature-demo-intents) will be an aid to developers looking to implement similar field plug-ins that use intents.
