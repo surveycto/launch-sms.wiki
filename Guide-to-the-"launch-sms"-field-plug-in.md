@@ -17,7 +17,7 @@ Thirdly, the **launch-sms** field plug-in also requires two parameters to be spe
 1. `number`: The phone number to send the message to. 
 2. `message`: The message to send to the specified number.
 
-Both of the above parameters can be dynamically be populated with values entered into fields in the form design. The [product documentation](https://docs.surveycto.com/02-designing-forms/03-advanced-topics/06.using-field-plug-ins.html) has specific instructions but in the end, your plug-in should be something like the following:
+Both of the above parameters can be dynamically populated with values entered into fields in the form design. The [product documentation](https://docs.surveycto.com/02-designing-forms/03-advanced-topics/06.using-field-plug-ins.html) has specific instructions but in the end, your plug-in should be something like the following:
 
 ```
 custom-launch-sms(number=${number},message=${message})
